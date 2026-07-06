@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+
+  --color-brand-50: #f5f1ea;
+  --color-brand-100: #ebe3d5;
+  --color-brand-200: #d8c9ae;
+  --color-brand-500: #b8893d;
+  --color-brand-600: #a16f2a;
+  --color-brand-700: #835820;
+
+  --color-forest-50: #eef5f0;
+  --color-forest-100: #d3e5d8;
+  --color-forest-500: #3e7a52;
+  --color-forest-700: #24523a;
+  --color-forest-800: #1a3d2e;
+  --color-forest-900: #102820;
+
+  --color-cream: #faf7f2;
+  --color-ink: #14171a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-display);
+  font-feature-settings: "ss01";
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-up {
+  animation: fadeUp 0.8s ease-out both;
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 40s linear infinite;
+}
